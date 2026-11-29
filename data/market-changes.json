@@ -19,6 +19,15 @@
       "asset": "@1197",
       "dex": null,
       "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-11-29T18:49:21Z:spot:@1198:spot_listed",
+      "observed_at": "2026-11-29T18:49:21Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1198",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
     }
   ]
 }
