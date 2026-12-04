@@ -13,6 +13,19 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/606",
+      "url": "https://t.me/hyperliquid_announcements/606",
+      "title": "Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.",
+      "content_text": "Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.\n\nThe Hyperliquid L1 has always been designed with minimal cryptographic dependencies. This both reduces the surface area for attack and makes migration simpler. In particular, the Hyperliquid L1 depends on secp256k1 ECDSA for both user and validator signatures. HyperBFT consensus does not rely on BLS or other signature aggregation schemes. The Hyperliquid L1 is well-positioned to move to post-quantum signatures once testing is complete. User signatures rely on the same signature scheme as EVM chains. Assets on…",
+      "date_published": "2026-12-04T07:46:10.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/605",
       "url": "https://t.me/hyperliquid_announcements/605",
       "title": "Biweekly Update",
@@ -122,19 +135,6 @@
       "title": "Weekly Update",
       "content_text": "Weekly Update\n\nProduct & Tech\n+ See the API announcements channel for updates to write priority fees\n\nNew Teams on HyperEVM & HyperCore\n+ Ensemble vaults are live on HyperEVM: https://x.com/ensembleio/status/2105313393393737951\n\nCommunity Highlights\n+ Jeff spoke about Hyperliquid on the Bloomberg Odd Lots podcast: https://x.com/TheStalwart/status/2110698207684813053\n+ Jeff's fireside at Token2049 was uploaded to YouTube: https://www.youtube.com/watch?v=t5s7LICMJKE\n+ Jeff spoke at DC Fintech Week in a fireside\n+ Racing in Hypurr World got an update:…",
       "date_published": "2026-10-20T07:52:45.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/596",
-      "url": "https://t.me/hyperliquid_announcements/596",
-      "title": "Weekly Update",
-      "content_text": "Weekly Update\n\nNew Teams on HyperEVM & HyperCore\n+ papertrade is live on HyperEVM:\nhttps://x.com/papertrade_xyz/status/2108852108766437759\n+ Xverse integrated Hyperliquid perps via builder codes: https://x.com/xverse/status/2108041688925229554\n\nCommunity Highlights\n+ Thank you to everyone who was part of the HL Community Event! https://x.com/HyperliquidX/status/2109326236145287621\n+ Jeff spoke at a fireside moderated by Shaunda at Blockworks DAS: https://x.com/shaundadevens/status/2107850028995985547?s=20\nOther recordings will be shared once available by the respective organizers",
-      "date_published": "2026-10-14T02:29:02.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",
