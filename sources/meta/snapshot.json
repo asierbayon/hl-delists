@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T23:43:51Z",
+  "fetched_at": "2026-12-07T10:12:17Z",
   "perps": {
     "0G": false,
     "2Z": false,
@@ -837,6 +837,7 @@
     "LIM",
     "LINK0",
     "LIQD",
+    "LIQDV",
     "LIQUID",
     "LMTS",
     "LOOP",
