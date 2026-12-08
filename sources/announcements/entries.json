@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "title": "Max leverage updated to 5x for XPL",
+      "createdAt": "2026-12-08T03:50:18.787Z",
+      "preview": "",
+      "uuid": "xomx32gmbkl",
+      "hash": "xomx32gmbkl-2026-12-08T03:50:53.598Z",
+      "category": "Updates"
+    },
+    {
       "title": "TWAP max/min price update",
       "createdAt": "2026-10-31T09:36:57.204Z",
       "preview": "Max/min price acts as a limit price instead of cancelling the remaining order",

@@ -13,6 +13,32 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/608",
+      "url": "https://t.me/hyperliquid_announcements/608",
+      "title": "Based on community request, max leverage was reduced to 5x for XPL. Note that max…",
+      "content_text": "Based on community request, max leverage was reduced to 5x for XPL. Note that max leverage decreases do not affect the liquidation price of open positions until they are modified. To reduce positions that exceed initial margin requirements under the new max leverage, use reduce-only orders. The first non-reduce-only order that modifies a position will subject it to the new max leverage and maintenance margin requirements. As a reminder, maintenance margin is half of the initial margin at max leverage. E.g., if max leverage is 10x, the maintenance margin is 5%.",
+      "date_published": "2026-12-08T03:49:45.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
+      "id": "https://t.me/hyperliquid_announcements/607",
+      "url": "https://t.me/hyperliquid_announcements/607",
+      "title": "Weekly Update",
+      "content_text": "Weekly Update\n\nTrading\n+ XTEN hyperp was converted to a regular perp\n\nCommunity Highlights\n+ Bloomberg Terminal now displays OI on Hyperliquid markets: https://x.com/M_McDonough/status/2129666026040140121\n+ European community members organized \"Hypurr Europe\" for local meet-ups and builder communities: https://x.com/hypurr_eu/status/2127795484592939486\n+ The Swiss community is hosting a Christmas-themed meet-up in Zurich on December 16: https://x.com/HyperliquidCH/status/2127729664034734347\n+ The Spanish community is hosting a padel tournament in Barcelona on December 27:…",
+      "date_published": "2026-12-08T02:33:52.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/606",
       "url": "https://t.me/hyperliquid_announcements/606",
       "title": "Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.",
@@ -109,32 +135,6 @@
       "title": "By community request, Extended ($XTEN) hyperp has been listed with up to 3x leverage.",
       "content_text": "By community request, Extended ($XTEN) hyperp has been listed with up to 3x leverage.\n\nAs a reminder, hyperps do not rely on any external data for the oracle price. Hyperps trade like perpetual contracts that users are familiar with, but do not require an external spot or index oracle price. Instead, the funding rate is determined relative to a moving average of the hyperp mark price. This makes the hyperp price more stable and less susceptible to manipulation, unlike usual pre-launch futures.\n\nWhen trading hyperps, funding rates are important to consider. If there is heavy price momentum in…",
       "date_published": "2026-10-27T06:50:07.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/598",
-      "url": "https://t.me/hyperliquid_announcements/598",
-      "title": "Payward, the parent company of Kraken, announced its intention to be the first…",
-      "content_text": "Payward, the parent company of Kraken, announced its intention to be the first CFTC-regulated deployer on HIP-3* markets. Payward will use Hyperliquid as the infrastructure layer to deploy perpetual futures markets for US clients. Subject to regulatory approval, Bitnomial, Payward’s CFTC-regulated DCM and DCO, would act as the HIP-3* deployer: creating, owning, and administering the markets and clearing and settling the contracts. If approved, NinjaTrader Clearing, Payward’s CFTC-registered FCM, would carry client accounts.\n\nHIP-3 will support optional deployer configuration for permissioned…",
-      "date_published": "2026-10-26T17:36:53.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/597",
-      "url": "https://t.me/hyperliquid_announcements/597",
-      "title": "Weekly Update",
-      "content_text": "Weekly Update\n\nProduct & Tech\n+ See the API announcements channel for updates to write priority fees\n\nNew Teams on HyperEVM & HyperCore\n+ Ensemble vaults are live on HyperEVM: https://x.com/ensembleio/status/2105313393393737951\n\nCommunity Highlights\n+ Jeff spoke about Hyperliquid on the Bloomberg Odd Lots podcast: https://x.com/TheStalwart/status/2110698207684813053\n+ Jeff's fireside at Token2049 was uploaded to YouTube: https://www.youtube.com/watch?v=t5s7LICMJKE\n+ Jeff spoke at DC Fintech Week in a fireside\n+ Racing in Hypurr World got an update:…",
-      "date_published": "2026-10-20T07:52:45.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",
