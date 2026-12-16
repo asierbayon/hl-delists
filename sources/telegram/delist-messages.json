@@ -382,5 +382,11 @@
     "datetime": "2026-08-31T10:42:46+00:00",
     "text": "Weekly Update \n\nProduct & Tech\n+ HIP-4 permissionless deployments were enabled on mainnet\n\nTrading\n+ PONS perps were listed; VINE perps were delisted\n+ HyENA's HIP-3 dex is sunsetting. See information on market wind-down here: https://docs.hyena.trade/\n\nNew Teams on HyperEVM & HyperCore\n+ Pumpfun added support for HyperEVM: https://x.com/Pumpfun/status/2092613331299291421\n\nCommunity Highlights\n+ Bloomberg wrote about Trade[XYZ]'s markets: https://www.bloomberg.com/news/articles/2026-08-24/the-500-billion-experiment-to-build-24-7-markets-on-blockchain\n+ The Hyperliquid community event will take place on the evening of October 5 in Singapore. Please register here: https://luma.com/HL2026Community",
     "url": "https://t.me/hyperliquid_announcements/585"
+  },
+  {
+    "id": 609,
+    "datetime": "2026-12-16T17:10:55+00:00",
+    "text": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December. \n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted.",
+    "url": "https://t.me/hyperliquid_announcements/609"
   }
 ]

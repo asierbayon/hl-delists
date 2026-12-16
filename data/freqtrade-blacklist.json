@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-24T07:15:00Z",
+  "generated_at": "2026-12-16T19:24:02Z",
   "description": "Main-dex Hyperliquid perp pairs whose status is delisted or scheduled. The pair form is BASE/USDC:USDC. HIP-3 markets are listed as dex:asset and are not converted into Freqtrade pairs.",
   "exchange": {
     "name": "hyperliquid",
@@ -44,6 +44,7 @@
       "OX/USDC:USDC",
       "PANDORA/USDC:USDC",
       "PIXEL/USDC:USDC",
+      "PNUT/USDC:USDC",
       "PROMPT/USDC:USDC",
       "RDNT/USDC:USDC",
       "REQ/USDC:USDC",
@@ -104,6 +105,7 @@
     "OX",
     "PANDORA",
     "PIXEL",
+    "PNUT",
     "PROMPT",
     "RDNT",
     "REQ",

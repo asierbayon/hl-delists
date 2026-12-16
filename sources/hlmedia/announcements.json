@@ -13,6 +13,19 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/609",
+      "url": "https://t.me/hyperliquid_announcements/609",
+      "title": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December.",
+      "content_text": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December.\n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted.",
+      "date_published": "2026-12-16T17:10:55.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/608",
       "url": "https://t.me/hyperliquid_announcements/608",
       "title": "Based on community request, max leverage was reduced to 5x for XPL. Note that max…",
@@ -122,19 +135,6 @@
       "title": "Weekly Update",
       "content_text": "Weekly Update\n\nProduct & Tech\n+ See the API announcements channel for various technical updates re: write priority fees, gossip priority slots, optional sub-builders, etc.\n\nTrading\n+ Payward, the parent company of Kraken, announced its intention to be the first CFTC-regulated deployer on HIP-3* markets\n+ XTEN hyperp was listed\n\nCommunity Highlights\n+ The India community is organizing an event in Mumbai on November 3: https://x.com/Hyperliquid_In/status/2112491773935472768\n+ HL Radio (by HL Global) recordings from the HL Community Event are live:…",
       "date_published": "2026-10-28T09:22:18.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/599",
-      "url": "https://t.me/hyperliquid_announcements/599",
-      "title": "By community request, Extended ($XTEN) hyperp has been listed with up to 3x leverage.",
-      "content_text": "By community request, Extended ($XTEN) hyperp has been listed with up to 3x leverage.\n\nAs a reminder, hyperps do not rely on any external data for the oracle price. Hyperps trade like perpetual contracts that users are familiar with, but do not require an external spot or index oracle price. Instead, the funding rate is determined relative to a moving average of the hyperp mark price. This makes the hyperp price more stable and less susceptible to manipulation, unlike usual pre-launch futures.\n\nWhen trading hyperps, funding rates are important to consider. If there is heavy price momentum in…",
-      "date_published": "2026-10-27T06:50:07.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",

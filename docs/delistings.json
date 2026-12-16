@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-11-24T07:15:00Z",
+  "generated_at": "2026-12-16T19:24:02Z",
   "entries": [
     {
       "id": "meta:hip3:hyna:BCH",
@@ -2653,6 +2653,31 @@
       ],
       "api_coin": "hyna:ZEC",
       "api_is_delisted": true
+    },
+    {
+      "id": "app:6l4nk3ed0l7:PNUT",
+      "asset": "PNUT",
+      "market": "perp",
+      "dex": null,
+      "market_name": null,
+      "kind": "delist_vote",
+      "status": "scheduled",
+      "announced_at": "2026-12-16T16:17:19Z",
+      "vote_time": "2026-12-17T09:00:00Z",
+      "vote_time_approximate": true,
+      "effective_time": null,
+      "effective_time_approximate": false,
+      "effective_time_end": null,
+      "settlement": "1h_oracle_twap",
+      "source_url": "https://app.hyperliquid.xyz/announcement/6l4nk3ed0l7",
+      "source_urls": [
+        "https://app.hyperliquid.xyz/announcement/6l4nk3ed0l7",
+        "https://t.me/hyperliquid_announcements/609"
+      ],
+      "excerpt": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December, based on community feedback.",
+      "reference_urls": [],
+      "api_coin": "PNUT",
+      "api_is_delisted": false
     }
   ]
 }

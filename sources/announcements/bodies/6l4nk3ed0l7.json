@@ -1,0 +1,9 @@
+{
+  "title": "Validator vote to delist PNUT",
+  "preview": "",
+  "content": "{\"blocks\":[{\"key\":\"3ivb6\",\"text\":\"Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December, based on community feedback.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"a40ao\",\"text\":\"If validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+  "category": "Delistings",
+  "createdAt": "2026-12-16T16:17:19.171Z",
+  "uuid": "6l4nk3ed0l7",
+  "hash": "6l4nk3ed0l7-2026-12-16T16:18:18.467Z"
+}

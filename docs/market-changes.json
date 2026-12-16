@@ -1,5 +1,51 @@
 {
   "schema_version": "1",
   "note": "Meta diffs start at the first committed snapshot. The baseline itself is not rewritten as historical listings or delistings.",
-  "changes": []
+  "changes": [
+    {
+      "id": "meta:2026-11-25T21:39:49Z:spot:@1195:spot_listed",
+      "observed_at": "2026-11-25T21:39:49Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1195",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-11-28T21:13:54Z:spot:@1197:spot_listed",
+      "observed_at": "2026-11-28T21:13:54Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1197",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-11-29T18:49:21Z:spot:@1198:spot_listed",
+      "observed_at": "2026-11-29T18:49:21Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1198",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-12-03T12:36:01Z:spot:@1196:spot_listed",
+      "observed_at": "2026-12-03T12:36:01Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1196",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-12-04T23:43:51Z:spot:@1199:spot_listed",
+      "observed_at": "2026-12-04T23:43:51Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1199",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
+    }
+  ]
 }
