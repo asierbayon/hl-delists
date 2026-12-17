@@ -46,6 +46,15 @@
       "asset": "@1199",
       "dex": null,
       "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-12-17T14:20:06Z:perp:PNUT:delisted",
+      "observed_at": "2026-12-17T14:20:06Z",
+      "kind": "delisted",
+      "market": "perp",
+      "asset": "PNUT",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
     }
   ]
 }

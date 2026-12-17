@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-16T19:24:02Z",
+  "generated_at": "2026-12-17T14:19:56Z",
   "entries": [
     {
       "id": "meta:hip3:hyna:BCH",
@@ -2661,7 +2661,7 @@
       "dex": null,
       "market_name": null,
       "kind": "delist_vote",
-      "status": "scheduled",
+      "status": "delisted",
       "announced_at": "2026-12-16T16:17:19Z",
       "vote_time": "2026-12-17T09:00:00Z",
       "vote_time_approximate": true,
@@ -2677,7 +2677,7 @@
       "excerpt": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December, based on community feedback.",
       "reference_urls": [],
       "api_coin": "PNUT",
-      "api_is_delisted": false
+      "api_is_delisted": true
     }
   ]
 }

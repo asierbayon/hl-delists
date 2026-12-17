@@ -4,12 +4,12 @@
     <title>Hyperliquid delistings</title>
     <link>https://asierbayon.github.io/hl-delists/</link>
     <description>Scheduled and completed Hyperliquid delistings, each linked to its public source. Times the source called approximate are marked as such.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 19:24:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:19:56 +0000</lastBuildDate>
     <item>
       <title>hyna:BCH observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:BCH</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -19,7 +19,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:BTC observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:BTC</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -29,7 +29,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:ETH observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:ETH</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -39,7 +39,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:GOLD observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:GOLD</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -49,7 +49,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:GOOGL observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:GOOGL</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -59,7 +59,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:IP observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:IP</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -69,7 +69,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:LIGHTER observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:LIGHTER</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -79,7 +79,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:LIT observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:LIT</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -89,7 +89,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:SILVER observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:SILVER</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -99,7 +99,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:XMR observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:XMR</guid>
-      <pubDate>Wed, 16 Dec 2026 19:24:02 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 14:19:56 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -1204,11 +1204,11 @@ Source: https://app.hyperliquid.xyz/announcement/nkbbby8yrh
 All HyENA (hyna) markets will be wound down and halted for trading starting from 31 August 2026 at 10:00 UTC. Traders can close or adjust positions from now until then. Markets are delisted sequentially, with one market entering delisting pricing each hour from 10:00 to 15:00 UTC daily, concluding on 02 September 2026 at 15:00 UTC. No action is required; open positions settle at the final mark price, and USDE margin is returned to spot balance. Refer here for the full settlement mechanics ann...</description>
     </item>
     <item>
-      <title>PNUT delist vote (scheduled)</title>
+      <title>PNUT delist vote (delisted)</title>
       <link>https://app.hyperliquid.xyz/announcement/6l4nk3ed0l7</link>
       <guid isPermaLink="false">app:6l4nk3ed0l7:PNUT</guid>
       <pubDate>Wed, 16 Dec 2026 16:17:19 +0000</pubDate>
-      <description>Status: scheduled
+      <description>Status: delisted
 Market: perp
 Vote time: 2026-12-17T09:00:00Z (approximate)
 Settlement described as: 1h_oracle_twap

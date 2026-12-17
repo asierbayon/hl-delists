@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T10:12:17Z",
+  "fetched_at": "2026-12-17T14:20:06Z",
   "perps": {
     "0G": false,
     "2Z": false,
@@ -150,7 +150,7 @@
     "PENGU": false,
     "PEOPLE": false,
     "PIXEL": true,
-    "PNUT": false,
+    "PNUT": true,
     "POL": false,
     "POLYX": false,
     "PONS": false,

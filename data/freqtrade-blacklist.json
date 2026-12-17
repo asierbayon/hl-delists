@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-16T19:24:02Z",
+  "generated_at": "2026-12-17T14:19:56Z",
   "description": "Main-dex Hyperliquid perp pairs whose status is delisted or scheduled. The pair form is BASE/USDC:USDC. HIP-3 markets are listed as dex:asset and are not converted into Freqtrade pairs.",
   "exchange": {
     "name": "hyperliquid",
