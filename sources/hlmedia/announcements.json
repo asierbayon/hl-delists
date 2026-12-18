@@ -13,6 +13,19 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/611",
+      "url": "https://t.me/hyperliquid_announcements/611",
+      "title": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.",
+      "content_text": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.\n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted.",
+      "date_published": "2026-12-18T15:55:37.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/610",
       "url": "https://t.me/hyperliquid_announcements/610",
       "title": "Based on community request, max leverage was reduced to 5x for FARTCOIN. Note that max…",
@@ -122,19 +135,6 @@
       "title": "Weekly Update",
       "content_text": "Weekly Update\n\nTrading\n+ ICE x trade[xyz] announced their intention to deploy HIP-3* markets: https://x.com/HyperliquidX/status/2115782848192118861\n+ Update to TWAPs: TWAP orders with a stop price will be paused instead of canceled when the stop price is breached. This allows TWAP orders to resume if the stop price is no longer breached within the TWAP duration\n\nNew Teams on HyperEVM & HyperCore\n+ Pumpfun integrated Hyperliquid perps via builder codes: https://x.com/Pumpfun/status/2115447518591103261\n+ EQX deployed RWA spot assets on HyperCore: https://x.com/eqxlabs/status/2114711144124281284…",
       "date_published": "2026-11-03T07:31:00.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/601",
-      "url": "https://t.me/hyperliquid_announcements/601",
-      "title": "Intercontinental Exchange (ICE) and trade[XYZ] have announced their plan to use…",
-      "content_text": "Intercontinental Exchange (ICE) and trade[XYZ] have announced their plan to use Hyperliquid as the infrastructure layer to deploy perpetual futures markets for US traders across crypto, equities, commodities, foreign exchange, and other real-world assets, subject to regulatory approvals. ICE operates NYSE and some of the largest exchanges and clearing houses globally.\n\nIn this structure:\n+ Hyperliquid serves as the underlying technology infrastructure via HIP-3*\n+ trade[XYZ] designs and implements the markets\n+ ICE operates the regulated market and clearing structure\n\nExisting trade[XYZ]…",
-      "date_published": "2026-10-29T15:34:40.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",

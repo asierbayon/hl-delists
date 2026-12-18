@@ -4,5 +4,11 @@
     "url": "https://t.me/hyperliquid_announcements/609",
     "datetime": "2026-12-16T17:10:55.000Z",
     "text": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December.\n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted."
+  },
+  {
+    "id": "https://t.me/hyperliquid_announcements/611",
+    "url": "https://t.me/hyperliquid_announcements/611",
+    "datetime": "2026-12-18T15:55:37.000Z",
+    "text": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.\n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted."
   }
 ]

@@ -1,0 +1,9 @@
+{
+  "title": "Validator vote to delist APEX",
+  "preview": "",
+  "content": "{\"blocks\":[{\"key\":\"6dfq9\",\"text\":\"Validators will vote on whether to delist APEX around 9:30 UTC on 22 December, based on community feedback.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}},{\"key\":\"ccnk0\",\"text\":\"If validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted.\",\"type\":\"unstyled\",\"depth\":0,\"inlineStyleRanges\":[],\"entityRanges\":[],\"data\":{}}],\"entityMap\":{}}",
+  "category": "Delistings",
+  "createdAt": "2026-12-18T15:55:46.409Z",
+  "uuid": "vhe315mtf78",
+  "hash": "vhe315mtf78-2026-12-18T15:56:20.952Z"
+}

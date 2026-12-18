@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-17T14:19:56Z",
+  "generated_at": "2026-12-18T19:09:40Z",
   "entries": [
     {
       "id": "meta:hip3:hyna:BCH",
@@ -2678,6 +2678,31 @@
       "reference_urls": [],
       "api_coin": "PNUT",
       "api_is_delisted": true
+    },
+    {
+      "id": "app:vhe315mtf78:APEX",
+      "asset": "APEX",
+      "market": "perp",
+      "dex": null,
+      "market_name": null,
+      "kind": "delist_vote",
+      "status": "scheduled",
+      "announced_at": "2026-12-18T15:55:37Z",
+      "vote_time": "2026-12-22T09:30:00Z",
+      "vote_time_approximate": true,
+      "effective_time": null,
+      "effective_time_approximate": false,
+      "effective_time_end": null,
+      "settlement": "1h_oracle_twap",
+      "source_url": "https://app.hyperliquid.xyz/announcement/vhe315mtf78",
+      "source_urls": [
+        "https://t.me/hyperliquid_announcements/611",
+        "https://app.hyperliquid.xyz/announcement/vhe315mtf78"
+      ],
+      "excerpt": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.",
+      "reference_urls": [],
+      "api_coin": "APEX",
+      "api_is_delisted": false
     }
   ]
 }
