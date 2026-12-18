@@ -13,6 +13,19 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/610",
+      "url": "https://t.me/hyperliquid_announcements/610",
+      "title": "Based on community request, max leverage was reduced to 5x for FARTCOIN. Note that max…",
+      "content_text": "Based on community request, max leverage was reduced to 5x for FARTCOIN. Note that max leverage decreases do not affect the liquidation price of open positions until they are modified. To reduce positions that exceed initial margin requirements under the new max leverage, use reduce-only orders. The first non-reduce-only order that modifies a position will subject it to the new max leverage and maintenance margin requirements. As a reminder, maintenance margin is half of the initial margin at max leverage. E.g., if max leverage is 10x, the maintenance margin is 5%.",
+      "date_published": "2026-12-18T05:48:24.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/609",
       "url": "https://t.me/hyperliquid_announcements/609",
       "title": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December.",
@@ -122,19 +135,6 @@
       "title": "Intercontinental Exchange (ICE) and trade[XYZ] have announced their plan to use…",
       "content_text": "Intercontinental Exchange (ICE) and trade[XYZ] have announced their plan to use Hyperliquid as the infrastructure layer to deploy perpetual futures markets for US traders across crypto, equities, commodities, foreign exchange, and other real-world assets, subject to regulatory approvals. ICE operates NYSE and some of the largest exchanges and clearing houses globally.\n\nIn this structure:\n+ Hyperliquid serves as the underlying technology infrastructure via HIP-3*\n+ trade[XYZ] designs and implements the markets\n+ ICE operates the regulated market and clearing structure\n\nExisting trade[XYZ]…",
       "date_published": "2026-10-29T15:34:40.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/600",
-      "url": "https://t.me/hyperliquid_announcements/600",
-      "title": "Weekly Update",
-      "content_text": "Weekly Update\n\nProduct & Tech\n+ See the API announcements channel for various technical updates re: write priority fees, gossip priority slots, optional sub-builders, etc.\n\nTrading\n+ Payward, the parent company of Kraken, announced its intention to be the first CFTC-regulated deployer on HIP-3* markets\n+ XTEN hyperp was listed\n\nCommunity Highlights\n+ The India community is organizing an event in Mumbai on November 3: https://x.com/Hyperliquid_In/status/2112491773935472768\n+ HL Radio (by HL Global) recordings from the HL Community Event are live:…",
-      "date_published": "2026-10-28T09:22:18.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",
