@@ -4,12 +4,12 @@
     <title>Hyperliquid delistings</title>
     <link>https://asierbayon.github.io/hl-delists/</link>
     <description>Scheduled and completed Hyperliquid delistings, each linked to its public source. Times the source called approximate are marked as such.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 19:09:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:28:25 +0000</lastBuildDate>
     <item>
       <title>hyna:BCH observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:BCH</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -19,7 +19,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:BTC observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:BTC</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -29,7 +29,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:ETH observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:ETH</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -39,7 +39,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:GOLD observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:GOLD</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -49,7 +49,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>cash:GOOGL observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:cash:GOOGL</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -59,7 +59,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:IP observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:IP</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -69,7 +69,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:LIGHTER observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:LIGHTER</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -79,7 +79,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:LIT observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:LIT</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -89,7 +89,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:SILVER observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:SILVER</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -99,7 +99,7 @@ isDelisted is true in the Hyperliquid info meta response. No matching delist ann
       <title>hyna:XMR observed delisted (delisted)</title>
       <link>https://api.hyperliquid.xyz/info</link>
       <guid isPermaLink="false">meta:hip3:hyna:XMR</guid>
-      <pubDate>Fri, 18 Dec 2026 19:09:40 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 13:28:25 +0000</pubDate>
       <description>Status: delisted
 Market: hip3
 Source: https://api.hyperliquid.xyz/info
@@ -1226,6 +1226,17 @@ Vote time: 2026-12-22T09:30:00Z (approximate)
 Settlement described as: 1h_oracle_twap
 Source: https://app.hyperliquid.xyz/announcement/vhe315mtf78
 Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.</description>
+    </item>
+    <item>
+      <title>vote scheduled delist (scheduled)</title>
+      <link>https://t.me/hyperliquid_announcements/612</link>
+      <guid isPermaLink="false">tg:612:vote</guid>
+      <pubDate>Sat, 19 Dec 2026 10:14:34 +0000</pubDate>
+      <description>Status: scheduled
+Market: perp
+Effective time: 2026-12-22T09:30:00Z
+Source: https://t.me/hyperliquid_announcements/612
+PNUT perp was delisted; APEX perp is scheduled for a delisting vote on 22 Dec at 9:30 UTC</description>
     </item>
   </channel>
 </rss>

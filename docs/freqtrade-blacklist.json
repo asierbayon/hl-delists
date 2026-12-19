@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-18T19:09:40Z",
+  "generated_at": "2026-12-19T13:28:25Z",
   "description": "Main-dex Hyperliquid perp pairs whose status is delisted or scheduled. The pair form is BASE/USDC:USDC. HIP-3 markets are listed as dex:asset and are not converted into Freqtrade pairs.",
   "exchange": {
     "name": "hyperliquid",
@@ -62,7 +62,8 @@
       "VINE/USDC:USDC",
       "YZY/USDC:USDC",
       "ZEREBRO/USDC:USDC",
-      "kDOGS/USDC:USDC"
+      "kDOGS/USDC:USDC",
+      "vote/USDC:USDC"
     ]
   },
   "coins": [
@@ -122,6 +123,7 @@
     "UNIBOT",
     "USTC",
     "VINE",
+    "vote",
     "YZY",
     "ZEREBRO"
   ],

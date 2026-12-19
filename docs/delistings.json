@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-18T19:09:40Z",
+  "generated_at": "2026-12-19T13:28:25Z",
   "entries": [
     {
       "id": "meta:hip3:hyna:BCH",
@@ -2672,7 +2672,8 @@
       "source_url": "https://app.hyperliquid.xyz/announcement/6l4nk3ed0l7",
       "source_urls": [
         "https://app.hyperliquid.xyz/announcement/6l4nk3ed0l7",
-        "https://t.me/hyperliquid_announcements/609"
+        "https://t.me/hyperliquid_announcements/609",
+        "https://t.me/hyperliquid_announcements/612"
       ],
       "excerpt": "Validators will vote on whether to delist PNUT around 9:00 UTC on 17 December, based on community feedback.",
       "reference_urls": [],
@@ -2703,6 +2704,30 @@
       "reference_urls": [],
       "api_coin": "APEX",
       "api_is_delisted": false
+    },
+    {
+      "id": "tg:612:vote",
+      "asset": "vote",
+      "market": "perp",
+      "dex": null,
+      "market_name": null,
+      "kind": "scheduled_delist",
+      "status": "scheduled",
+      "announced_at": "2026-12-19T10:14:34Z",
+      "vote_time": null,
+      "vote_time_approximate": false,
+      "effective_time": "2026-12-22T09:30:00Z",
+      "effective_time_approximate": false,
+      "effective_time_end": null,
+      "settlement": null,
+      "source_url": "https://t.me/hyperliquid_announcements/612",
+      "source_urls": [
+        "https://t.me/hyperliquid_announcements/612"
+      ],
+      "excerpt": "PNUT perp was delisted; APEX perp is scheduled for a delisting vote on 22 Dec at 9:30 UTC",
+      "reference_urls": [],
+      "api_coin": null,
+      "api_is_delisted": null
     }
   ]
 }

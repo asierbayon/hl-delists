@@ -13,6 +13,19 @@
   },
   "items": [
     {
+      "id": "https://t.me/hyperliquid_announcements/612",
+      "url": "https://t.me/hyperliquid_announcements/612",
+      "title": "Weekly Update",
+      "content_text": "Weekly Update\n\nTrading / Deposits\n+ Max leverage was reduced to 5x for XPL and FARTCOIN\n+ PNUT perp was delisted; APEX perp is scheduled for a delisting vote on 22 Dec at 9:30 UTC\n+ Unit will discontinue deposit and withdrawal support for MON (Monad). Please see their announcement: https://x.com/unitxyz/status/2133936900205388055.\n-- Unit will stop processing MON deposits on 22 December at 02:30 (UTC). Do not send MON to a Unit deposit address after this time; they will be lost.\n-- Users can withdraw MON to Monad until 29 January at 02:30 (UTC). Users who want to hold MON on Monad should…",
+      "date_published": "2026-12-19T10:14:34.000Z",
+      "authors": [
+        {
+          "name": "Hyperliquid Announcements · Telegram",
+          "url": "https://t.me/hyperliquid_announcements"
+        }
+      ]
+    },
+    {
       "id": "https://t.me/hyperliquid_announcements/611",
       "url": "https://t.me/hyperliquid_announcements/611",
       "title": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.",
@@ -122,19 +135,6 @@
       "title": "Weekly Update",
       "content_text": "Weekly Update\n\nProduct & Tech\n+ As a reminder, those running nanoreth should update to the latest version to ensure compatibility with hl-node. No action needed for hl-node users.\n\nNew Teams on Hyperliquid\n+ Bitso integrated Hyperliquid perps via builder codes: https://x.com/Bitso/status/2119900353713840198\n+ Elysium launched as an L2 on Hyperliquid: https://x.com/Enter_Elysium/status/2119777337952841977\n+ Delpho's yield products are live on HyperEVM: https://x.com/delpho_labs/status/2120973543781372099\n+ Alchemy added support for HyperCore data:…",
       "date_published": "2026-11-16T09:09:23.000Z",
-      "authors": [
-        {
-          "name": "Hyperliquid Announcements · Telegram",
-          "url": "https://t.me/hyperliquid_announcements"
-        }
-      ]
-    },
-    {
-      "id": "https://t.me/hyperliquid_announcements/602",
-      "url": "https://t.me/hyperliquid_announcements/602",
-      "title": "Weekly Update",
-      "content_text": "Weekly Update\n\nTrading\n+ ICE x trade[xyz] announced their intention to deploy HIP-3* markets: https://x.com/HyperliquidX/status/2115782848192118861\n+ Update to TWAPs: TWAP orders with a stop price will be paused instead of canceled when the stop price is breached. This allows TWAP orders to resume if the stop price is no longer breached within the TWAP duration\n\nNew Teams on HyperEVM & HyperCore\n+ Pumpfun integrated Hyperliquid perps via builder codes: https://x.com/Pumpfun/status/2115447518591103261\n+ EQX deployed RWA spot assets on HyperCore: https://x.com/eqxlabs/status/2114711144124281284…",
-      "date_published": "2026-11-03T07:31:00.000Z",
       "authors": [
         {
           "name": "Hyperliquid Announcements · Telegram",

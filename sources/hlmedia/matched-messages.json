@@ -10,5 +10,11 @@
     "url": "https://t.me/hyperliquid_announcements/611",
     "datetime": "2026-12-18T15:55:37.000Z",
     "text": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.\n\nIf validators vote to delist an asset, the perps will settle to the 1 hour time weighted spot oracle price before the scheduled delisting voting time, and open orders will be canceled. Close any positions beforehand to avoid automatic settlement. After settlement, no new orders will be accepted."
+  },
+  {
+    "id": "https://t.me/hyperliquid_announcements/612",
+    "url": "https://t.me/hyperliquid_announcements/612",
+    "datetime": "2026-12-19T10:14:34.000Z",
+    "text": "Weekly Update\n\nTrading / Deposits\n+ Max leverage was reduced to 5x for XPL and FARTCOIN\n+ PNUT perp was delisted; APEX perp is scheduled for a delisting vote on 22 Dec at 9:30 UTC\n+ Unit will discontinue deposit and withdrawal support for MON (Monad). Please see their announcement: https://x.com/unitxyz/status/2133936900205388055.\n-- Unit will stop processing MON deposits on 22 December at 02:30 (UTC). Do not send MON to a Unit deposit address after this time; they will be lost.\n-- Users can withdraw MON to Monad until 29 January at 02:30 (UTC). Users who want to hold MON on Monad should…"
   }
 ]
