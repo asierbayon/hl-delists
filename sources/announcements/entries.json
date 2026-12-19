@@ -1,11 +1,19 @@
 {
   "entries": [
     {
+      "title": "Access restriction for Kucoin-related activity",
+      "createdAt": "2026-12-19T15:40:42.307Z",
+      "preview": "",
+      "uuid": "jvqh40k1va",
+      "hash": "jvqh40k1va-2026-12-19T15:48:08.154Z",
+      "category": "Updates"
+    },
+    {
       "title": "MON (Monad) deposits and withdrawals discontinued",
       "createdAt": "2026-12-19T03:25:44.411Z",
       "preview": "",
       "uuid": "g4ru0oegpfr",
-      "hash": "g4ru0oegpfr-2026-12-19T03:33:02.070Z",
+      "hash": "g4ru0oegpfr-2026-12-19T05:53:35.606Z",
       "category": "Updates"
     },
     {
