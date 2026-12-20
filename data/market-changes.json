@@ -55,6 +55,15 @@
       "asset": "PNUT",
       "dex": null,
       "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-12-20T19:00:21Z:spot:@1200:spot_listed",
+      "observed_at": "2026-12-20T19:00:21Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1200",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
     }
   ]
 }
