@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T19:00:21Z",
+  "fetched_at": "2026-12-22T11:42:50Z",
   "perps": {
     "0G": false,
     "2Z": false,
@@ -14,7 +14,7 @@
     "ALT": false,
     "ANIME": false,
     "APE": false,
-    "APEX": false,
+    "APEX": true,
     "APT": false,
     "AR": false,
     "ARB": false,

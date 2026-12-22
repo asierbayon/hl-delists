@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-19T13:28:25Z",
+  "generated_at": "2026-12-22T11:42:42Z",
   "entries": [
     {
       "id": "meta:hip3:hyna:BCH",
@@ -2687,7 +2687,7 @@
       "dex": null,
       "market_name": null,
       "kind": "delist_vote",
-      "status": "scheduled",
+      "status": "delisted",
       "announced_at": "2026-12-18T15:55:37Z",
       "vote_time": "2026-12-22T09:30:00Z",
       "vote_time_approximate": true,
@@ -2703,7 +2703,7 @@
       "excerpt": "Validators will vote on whether to delist APEX around 9:30 UTC on 22 December.",
       "reference_urls": [],
       "api_coin": "APEX",
-      "api_is_delisted": false
+      "api_is_delisted": true
     },
     {
       "id": "tg:612:vote",
@@ -2712,7 +2712,7 @@
       "dex": null,
       "market_name": null,
       "kind": "scheduled_delist",
-      "status": "scheduled",
+      "status": "unconfirmed",
       "announced_at": "2026-12-19T10:14:34Z",
       "vote_time": null,
       "vote_time_approximate": false,
