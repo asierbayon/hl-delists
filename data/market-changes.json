@@ -73,6 +73,15 @@
       "asset": "APEX",
       "dex": null,
       "source_url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "id": "meta:2026-12-24T02:40:27Z:spot:@1311:spot_listed",
+      "observed_at": "2026-12-24T02:40:27Z",
+      "kind": "spot_listed",
+      "market": "spot",
+      "asset": "@1311",
+      "dex": null,
+      "source_url": "https://api.hyperliquid.xyz/info"
     }
   ]
 }
